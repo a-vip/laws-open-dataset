@@ -1,5 +1,53 @@
 [
   {
+    "id": 4822,
+    "system_name": "Be Ready: Britain Is Preparing for War and Telling Households It Is About Storms",
+    "system_type": "Military AI / Policy Framework",
+    "manufacturer_developer": "See Dossier",
+    "country_of_origin": "International",
+    "publication_date": "2026-12-04",
+    "autonomy_assessment": "Evaluated under Meaningful Human Control (MHC) & IHL",
+    "canonical_dossier_url": "https://aviperera.com/be-ready-britain-preparing-for-war-storms/",
+    "lead_researcher": "Avi Perera",
+    "citation_source": "aviperera.com"
+  },
+  {
+    "id": 4824,
+    "system_name": "Shahed Drone (Shahed 136 / Geran 2)",
+    "system_type": "Uncrewed Aerial System (UAS)",
+    "manufacturer_developer": "Shahed Aviation Industries design, with Iran Aircraft Manufacturing Industrial Company HESA widely reported as producer",
+    "country_of_origin": "Iran",
+    "publication_date": "2026-12-03",
+    "autonomy_assessment": "Autonomous Targeting / Terminal Guidance",
+    "canonical_dossier_url": "https://aviperera.com/shahed-136-geran-2/",
+    "lead_researcher": "Avi Perera",
+    "citation_source": "aviperera.com"
+  },
+  {
+    "id": 4784,
+    "system_name": "CCW Review Conference 2026 Outcome: States Agree to “Elaborate” an Autonomous Weapons Instrument, Not Negotiate One",
+    "system_type": "Military AI / Policy Framework",
+    "manufacturer_developer": "See Dossier",
+    "country_of_origin": "International",
+    "publication_date": "2026-12-02",
+    "autonomy_assessment": "Autonomous Targeting / Terminal Guidance",
+    "canonical_dossier_url": "https://aviperera.com/ccw-review-conference-2026/",
+    "lead_researcher": "Avi Perera",
+    "citation_source": "aviperera.com"
+  },
+  {
+    "id": 4765,
+    "system_name": "US Midterm Elections 2026 Results: Democrats Win Congress, and What It Means for the World",
+    "system_type": "Military AI / Policy Framework",
+    "manufacturer_developer": "See Dossier",
+    "country_of_origin": "International",
+    "publication_date": "2026-12-01",
+    "autonomy_assessment": "Autonomous Targeting / Terminal Guidance",
+    "canonical_dossier_url": "https://aviperera.com/us-midterms-2026-results-what-it-means/",
+    "lead_researcher": "Avi Perera",
+    "citation_source": "aviperera.com"
+  },
+  {
     "id": 4697,
     "system_name": "OpenAI’s Agent Hacked Australia’s Medicare Portal: What the 84-Day Timeline Reveals",
     "system_type": "Military AI / Policy Framework",
@@ -1148,54 +1196,6 @@
     "publication_date": "2024-10-22",
     "autonomy_assessment": "Evaluated under Meaningful Human Control (MHC) & IHL",
     "canonical_dossier_url": "https://aviperera.com/implementing-ethical-ai-in-small-businesses-a-practical-guide-2024/",
-    "lead_researcher": "Avi Perera",
-    "citation_source": "aviperera.com"
-  },
-  {
-    "id": 2190,
-    "system_name": "Best AI Ethics Training Programs for Corporations: A 2024 Guide",
-    "system_type": "Military AI / Policy Framework",
-    "manufacturer_developer": "See Dossier",
-    "country_of_origin": "International",
-    "publication_date": "2024-10-21",
-    "autonomy_assessment": "Evaluated under Meaningful Human Control (MHC) & IHL",
-    "canonical_dossier_url": "https://aviperera.com/best-ai-ethics-training-programs-for-corporations-a-2024-guide/",
-    "lead_researcher": "Avi Perera",
-    "citation_source": "aviperera.com"
-  },
-  {
-    "id": 2183,
-    "system_name": "Best AI Regulatory Compliance Tools for Businesses (2026)",
-    "system_type": "Military AI / Policy Framework",
-    "manufacturer_developer": "See Dossier",
-    "country_of_origin": "International",
-    "publication_date": "2024-10-20",
-    "autonomy_assessment": "Autonomous Targeting / Terminal Guidance",
-    "canonical_dossier_url": "https://aviperera.com/best-ai-regulatory-compliance-tools-for-businesses-2024/",
-    "lead_researcher": "Avi Perera",
-    "citation_source": "aviperera.com"
-  },
-  {
-    "id": 2145,
-    "system_name": "The Perfection Trap (Thomas Curran) – Book Summary, Notes & Highlights",
-    "system_type": "Military AI / Policy Framework",
-    "manufacturer_developer": "See Dossier",
-    "country_of_origin": "International",
-    "publication_date": "2024-10-19",
-    "autonomy_assessment": "Evaluated under Meaningful Human Control (MHC) & IHL",
-    "canonical_dossier_url": "https://aviperera.com/the-perfection-trap-thomas-curran-book-summary-notes-highlights/",
-    "lead_researcher": "Avi Perera",
-    "citation_source": "aviperera.com"
-  },
-  {
-    "id": 2069,
-    "system_name": "Superintelligence (Nick Bostrom) – Book Summary, Notes & Highlights",
-    "system_type": "Military AI / Policy Framework",
-    "manufacturer_developer": "See Dossier",
-    "country_of_origin": "International",
-    "publication_date": "2024-10-18",
-    "autonomy_assessment": "Evaluated under Meaningful Human Control (MHC) & IHL",
-    "canonical_dossier_url": "https://aviperera.com/superintelligence-nick-bostrom-book-summary-notes-highlights/",
     "lead_researcher": "Avi Perera",
     "citation_source": "aviperera.com"
   }
