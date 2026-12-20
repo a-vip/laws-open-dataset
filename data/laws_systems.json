@@ -1,5 +1,17 @@
 [
   {
+    "id": 4971,
+    "system_name": "IDF Where’s Daddy?",
+    "system_type": "Targeting & Decision AI",
+    "manufacturer_developer": "See Dossier",
+    "country_of_origin": "Israel",
+    "publication_date": "2026-12-15",
+    "autonomy_assessment": "Autonomous Targeting / Terminal Guidance",
+    "canonical_dossier_url": "https://aviperera.com/wheres-daddy/",
+    "lead_researcher": "Avi Perera",
+    "citation_source": "aviperera.com"
+  },
+  {
     "id": 4959,
     "system_name": "IDF Gospel (Habsora)",
     "system_type": "Military AI / Policy Framework",
@@ -1184,18 +1196,6 @@
     "publication_date": "2024-10-27",
     "autonomy_assessment": "Evaluated under Meaningful Human Control (MHC) & IHL",
     "canonical_dossier_url": "https://aviperera.com/ai-in-healthcare-balancing-innovation-and-patient-rights/",
-    "lead_researcher": "Avi Perera",
-    "citation_source": "aviperera.com"
-  },
-  {
-    "id": 2206,
-    "system_name": "The Role of Ethics Review Boards in AI Research and Development",
-    "system_type": "Military AI / Policy Framework",
-    "manufacturer_developer": "See Dossier",
-    "country_of_origin": "International",
-    "publication_date": "2024-10-26",
-    "autonomy_assessment": "Autonomous Targeting / Terminal Guidance",
-    "canonical_dossier_url": "https://aviperera.com/the-role-of-ethics-review-boards-in-ai-research-and-development/",
     "lead_researcher": "Avi Perera",
     "citation_source": "aviperera.com"
   }
